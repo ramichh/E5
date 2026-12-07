@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Maquette Topologie Cisco Packet Tracer — Agence bancaire">
+  <rect width="800" height="450" rx="16" fill="#070d1d" stroke="#00e5ff" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="38" rx="16" fill="#0d172e"/>
+  <circle cx="24" cy="19" r="5" fill="#ef4444"/><circle cx="42" cy="19" r="5" fill="#3b82f6"/><circle cx="60" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" font-family="monospace" font-size="13" fill="#00e5ff">CISCO PACKET TRACER — TOPOLOGIE SEGMENTÉE</text>
+  <g stroke="#3b82f6" stroke-width="2.4">
+    <line x1="400" y1="116" x2="400" y2="178"/>
+    <line x1="400" y1="230" x2="175" y2="305"/>
+    <line x1="400" y1="230" x2="400" y2="305"/>
+    <line x1="400" y1="230" x2="625" y2="305"/>
+  </g>
+  <rect x="295" y="64" width="210" height="52" rx="10" fill="#0d172e" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="400" y="95" text-anchor="middle" font-family="monospace" font-size="13.5" fill="#e9d5ff">Routeur Cisco (Interconnexion)</text>
+  <rect x="275" y="178" width="250" height="52" rx="10" fill="#0d172e" stroke="#00e5ff" stroke-width="2"/>
+  <text x="400" y="209" text-anchor="middle" font-family="monospace" font-size="13.5" fill="#00e5ff">Switch Cisco Catalyst (VLANs)</text>
+  <rect x="75" y="305" width="200" height="68" rx="10" fill="#0b1428" stroke="#3b82f6" stroke-width="2"/>
+  <text x="175" y="334" text-anchor="middle" font-family="monospace" font-size="13" fill="#f8fafc">Postes Utilisateurs</text>
+  <text x="175" y="356" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#94a3b8">Segment VLAN 10</text>
+  <rect x="300" y="305" width="200" height="68" rx="10" fill="#0b1428" stroke="#10b981" stroke-width="2"/>
+  <text x="400" y="334" text-anchor="middle" font-family="monospace" font-size="13" fill="#f8fafc">Imprimantes Réseau</text>
+  <text x="400" y="356" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#94a3b8">Segment VLAN 20</text>
+  <rect x="525" y="305" width="200" height="68" rx="10" fill="#0b1428" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="625" y="334" text-anchor="middle" font-family="monospace" font-size="13" fill="#f8fafc">Administration</text>
+  <text x="625" y="356" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#94a3b8">Segment VLAN 30</text>
+  <text x="400" y="415" text-anchor="middle" font-family="monospace" font-size="12" fill="#64748b">Architecture logique multi-segments — Adressage IPv4 &amp; tests de connectivité</text>
+</svg>

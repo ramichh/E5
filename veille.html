@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille Technologique — CHERIF RAMI | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="veille">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Compétence B1.6 — Veille informationnelle</span>
+        <h1 class="page-title">Veille <span class="gradient-text">Technologique</span></h1>
+        <p class="page-lead">Suivi des thématiques cybersécurité, sécurité des réseaux, vulnérabilités, équipements Cisco, Linux, administration systèmes, VPN et virtualisation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="template-notice">
+          <div>
+            <strong>Engagement d'authenticité :</strong> Aucune fausse actualité ni fausse référence n'est générée. Les cartes marquées <em>« Cadre à compléter »</em> sont prêtes pour accueillir vos véritables lectures issues des sources officielles ci-dessous.
+          </div>
+        </div>
+
+        <div class="section-header reveal" style="margin-bottom:18px;">
+          <div>
+            <span class="page-kicker">// Sources officielles de référence</span>
+            <h2>Mes sources de veille</h2>
+          </div>
+        </div>
+        <div class="grid-4" id="veille-sources-grid" style="margin-bottom:40px;"></div>
+
+        <div class="filter-bar no-print" id="veille-filters"></div>
+        <div class="grid-2" id="veille-articles-grid" style="margin-bottom:48px;"></div>
+
+        <!-- Formulaire d'ajout -->
+        <section class="glass-card hud-corners no-print reveal" aria-labelledby="titre-ajout-veille">
+          <div style="margin-bottom:18px;">
+            <span class="page-kicker">// Enrichir ma veille</span>
+            <h2 id="titre-ajout-veille">Ajouter un article de veille technologique</h2>
+            <p style="color:var(--text-secondary);font-size:0.9rem;">Les articles saisis sont enregistrés localement dans votre navigateur.</p>
+          </div>
+
+          <form id="veille-add-form" class="form-grid">
+            <div class="form-group">
+              <label for="veille-theme">Thème</label>
+              <select id="veille-theme" class="form-control" required></select>
+            </div>
+            <div class="form-group">
+              <label for="veille-date">Date de l'article</label>
+              <input type="date" id="veille-date" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="veille-titre">Titre</label>
+              <input type="text" id="veille-titre" class="form-control" placeholder="Titre réel de l'article suivi..." required>
+            </div>
+            <div class="form-group">
+              <label for="veille-source">Source (nom ou URL)</label>
+              <input type="text" id="veille-source" class="form-control" placeholder="Ex : CERT-FR, Cisco Advisory..." required>
+            </div>
+            <div class="form-group full">
+              <label for="veille-resume">Résumé</label>
+              <textarea id="veille-resume" class="form-control" placeholder="Résumé factuel de l'actualité..." required></textarea>
+            </div>
+            <div class="form-group full">
+              <label for="veille-analyse">Analyse personnelle</label>
+              <textarea id="veille-analyse" class="form-control" placeholder="Votre analyse technique..." required></textarea>
+            </div>
+            <div class="form-group full">
+              <label for="veille-interet">Intérêt professionnel</label>
+              <textarea id="veille-interet" class="form-control" placeholder="Lien avec le métier SISR et vos réalisations..." required></textarea>
+            </div>
+            <div class="form-group full" style="display:flex;justify-content:flex-end;">
+              <button type="submit" class="btn btn-primary">Ajouter cet article</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

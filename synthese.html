@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de Synthèse E5 — CHERIF RAMI | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="synthese">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Référentiel Officiel BTS SIO • Bloc 1</span>
+        <h1 class="page-title">Tableau de <span class="gradient-text">Synthèse E5</span></h1>
+        <p class="page-lead">Vue interactive des 6 compétences officielles (B1.1 à B1.6) reliant mes stages à la BEA et mes projets techniques.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="template-notice no-print">
+          <div>
+            <strong>Navigation directe vers les fiches :</strong> Cliquez sur n'importe quelle ligne du tableau (<strong>B1.1</strong> à <strong>B1.6</strong>) pour ouvrir le détail de la compétence et accéder aux fiches associées. Pour <strong>B1.3</strong> et <strong>B1.4</strong>, des emplacements dédiés sont prévus pour ajouter vos preuves complémentaires.
+          </div>
+          <button type="button" class="btn btn-sm btn-outline" onclick="window.print()">Imprimer pour le jury</button>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="e5-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Compétence &amp; Définition</th>
+                <th>Réalisations associées</th>
+                <th>Stage concerné</th>
+                <th>Projet associé</th>
+                <th>Outils</th>
+                <th>Preuves</th>
+                <th>Mobilisation</th>
+              </tr>
+            </thead>
+            <tbody id="e5-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

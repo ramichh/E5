@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stage 2 — BEA (Infrastructures Cisco &amp; Réseaux) | CHERIF RAMI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="stage2">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Expérience 2 • Banque Extérieure d’Algérie</span>
+        <h1 class="page-title">STAGE 2 — <span class="gradient-text">BANQUE EXTÉRIEURE D’ALGÉRIE (BEA)</span></h1>
+        <p class="page-lead">Service Télécommunications (Algérie) — Infrastructures réseau Cisco (Packet Tracer, Catalyst N3, Routeurs), cybersécurité bancaire et notions de virtualisation/système.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="stage-company-info" style="margin-bottom:44px;"></div>
+
+        <div class="section-header reveal">
+          <div>
+            <span class="page-kicker">// Fiches techniques détaillées</span>
+            <h2>Réalisations — Stage 2 (BEA)</h2>
+          </div>
+          <p>5 fiches techniques développées autour de Cisco Packet Tracer, Catalyst N3, Routeurs Cisco, cybersécurité bancaire et virtualisation/système.</p>
+        </div>
+
+        <div class="toolbar-controls no-print">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="realisations-search" placeholder="Rechercher dans les fiches Stage 2..." aria-label="Rechercher dans les fiches">
+          </div>
+        </div>
+        <div class="filter-bar no-print" id="realisations-tech-filters"></div>
+
+        <div class="grid-3" id="fiches-grid" style="margin-bottom:44px;"></div>
+
+        <!-- ILLUSTRATIONS PÉDAGOGIQUES & EMPLACEMENTS CAPTURES STAGE 2 -->
+        <div class="grid-2" style="margin-bottom:32px;">
+          <article class="glass-card reveal">
+            <span class="badge badge-cyan" style="margin-bottom:10px;">Fiche 1 • Grande capture Packet Tracer</span>
+            <h3 style="margin-bottom:10px;">Maquette d'agence bancaire (Cisco Packet Tracer)</h3>
+            <p style="color:var(--text-secondary);font-size:0.88rem;margin-bottom:12px;">Schéma type et emplacement réservé pour votre grande capture d'écran Packet Tracer (cliquez pour zoomer).</p>
+            <div class="capture-thumb" data-gallery-zoom="../assets/captures/capture-placeholder-2.svg" data-gallery-title="Grande capture Cisco Packet Tracer — Stage 2 BEA">
+              <img src="../assets/captures/capture-placeholder-2.svg" alt="Emplacement grande capture Cisco Packet Tracer">
+              <div class="capture-caption">Grande capture Packet Tracer (À remplacer par votre capture)</div>
+            </div>
+          </article>
+
+          <article class="glass-card reveal reveal-delay-1">
+            <span class="badge badge-violet" style="margin-bottom:10px;">Fiche 3 • Illustration Routeur Cisco</span>
+            <h3 style="margin-bottom:10px;">Schéma pédagogique d'un routeur Cisco &amp; interfaces</h3>
+            <p style="color:var(--text-secondary);font-size:0.88rem;margin-bottom:12px;">Illustration des interfaces et vérifications IOS (aucun protocole de routage non vérifié n'est inventé).</p>
+            <div class="capture-thumb" data-gallery-zoom="../assets/images/router-cisco-schema.svg" data-gallery-title="Illustration pédagogique Routeur Cisco — Interfaces &amp; IOS">
+              <img src="../assets/images/router-cisco-schema.svg" alt="Illustration routeur Cisco et interfaces">
+              <div class="capture-caption">Illustration routeur Cisco — Cliquez pour agrandir</div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Encadré commandes pédagogiques Cisco IOS -->
+        <article class="glass-card reveal">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+            <h3>Documentation technique — Exemples pédagogiques Cisco IOS (Fiche 2 &amp; Fiche 3)</h3>
+            <span class="badge badge-template">Exemples à adapter à la config réelle</span>
+          </div>
+          <p style="color:var(--text-secondary);font-size:0.88rem;margin-bottom:12px;">
+            Ces commandes sont présentées à titre de documentation pédagogique pour illustrer l'accès Cisco IOS, la création de VLAN sur Catalyst et la vérification des interfaces sur routeur :
+          </p>
+          <div class="ios-block">
+            <div class="ios-block-head">
+              <span>Cisco IOS — Exemples pédagogiques Switch Catalyst &amp; Routeur</span>
+            </div>
+            <pre><code>! Switch Cisco Catalyst — Création VLAN et vérification
+Switch&gt; enable
+Switch# configure terminal
+Switch(config)# vlan 10
+Switch(config-vlan)# name UTILISATEURS
+Switch(config-vlan)# interface GigabitEthernet0/1
+Switch(config-if)# switchport mode access
+Switch(config-if)# switchport access vlan 10
+Switch(config-if)# no shutdown
+Switch# show vlan brief
+
+! Routeur Cisco — Vérification des interfaces et routes
+Router# show ip interface brief
+Router# show ip route</code></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

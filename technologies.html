@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Environnement Technologique — CHERIF RAMI | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="technologies">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Stack réelle SISR</span>
+        <h1 class="page-title">Environnement <span class="gradient-text">Technologique</span></h1>
+        <p class="page-lead">Les 12 technologies réellement utilisées en formation, en travaux pratiques et lors de mes stages à la BEA.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar-controls no-print">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="tech-search" placeholder="Filtrer par nom ou usage (Cisco, Debian, WireGuard...)" aria-label="Rechercher une technologie">
+          </div>
+        </div>
+        <div class="filter-bar no-print" id="tech-filters"></div>
+        <div class="grid-3" id="tech-gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

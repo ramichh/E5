@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences Techniques — CHERIF RAMI | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="competences">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Savoir-faire technique SISR</span>
+        <h1 class="page-title">Compétences <span class="gradient-text">Techniques</span></h1>
+        <p class="page-lead">7 domaines techniques couvrant les réseaux Cisco, Packet Tracer, les systèmes Linux/Windows, VirtualBox, la cybersécurité, le support informatique et les outils réellement utilisés.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="template-notice no-print">
+          <div>
+            <strong>Niveaux modifiables (aucun faux pourcentage) :</strong> Les indicateurs sont par défaut sur <em>« À définir »</em>. Cliquez sur <strong>Configurer mes niveaux</strong> pour ajuster chaque compétence selon votre propre auto-évaluation.
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="btn btn-sm btn-outline" id="btn-toggle-skill-edit">Configurer mes niveaux</button>
+            <button type="button" class="btn btn-sm btn-violet" id="btn-export-skills">Exporter JSON</button>
+            <button type="button" class="btn btn-sm btn-outline" id="btn-reset-skills">Réinitialiser</button>
+          </div>
+        </div>
+
+        <div class="toolbar-controls no-print">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="competences-search" placeholder="Rechercher une compétence (ex : VLAN, WireGuard, SSH...)" aria-label="Rechercher une compétence">
+          </div>
+        </div>
+
+        <div class="filter-bar no-print" id="competences-filters"></div>
+        <div id="competences-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

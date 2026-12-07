@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Schéma Support et Mise en service postes — Stage 1 BEA">
+  <rect width="800" height="450" rx="16" fill="#070d1d" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="38" rx="16" fill="#0d172e"/>
+  <circle cx="24" cy="19" r="5" fill="#ef4444"/><circle cx="42" cy="19" r="5" fill="#3b82f6"/><circle cx="60" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" font-family="monospace" font-size="13" fill="#00e5ff">BEA — SERVICE TÉLÉCOMMUNICATIONS • SUPPORT &amp; POSTES</text>
+  <rect x="36" y="68" width="225" height="280" rx="12" fill="#0b1428" stroke="#00e5ff" stroke-opacity="0.45"/>
+  <text x="148" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f8fafc">1. Postes Windows</text>
+  <text x="54" y="142" font-family="monospace" font-size="12" fill="#94a3b8">• Installation OS</text>
+  <text x="54" y="172" font-family="monospace" font-size="12" fill="#94a3b8">• Config initiale</text>
+  <text x="54" y="202" font-family="monospace" font-size="12" fill="#94a3b8">• Pilotes matériel</text>
+  <text x="54" y="232" font-family="monospace" font-size="12" fill="#94a3b8">• Logiciels requis</text>
+  <text x="54" y="262" font-family="monospace" font-size="12" fill="#10b981">✓ Tests validés</text>
+  <rect x="287" y="68" width="225" height="280" rx="12" fill="#0b1428" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <text x="399" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f8fafc">2. Imprimantes Réseau</text>
+  <text x="305" y="142" font-family="monospace" font-size="12" fill="#94a3b8">• Raccordement LAN</text>
+  <text x="305" y="172" font-family="monospace" font-size="12" fill="#94a3b8">• Config réseau</text>
+  <text x="305" y="202" font-family="monospace" font-size="12" fill="#94a3b8">• Paramétrage PC</text>
+  <text x="305" y="232" font-family="monospace" font-size="12" fill="#94a3b8">• Communication IP</text>
+  <text x="305" y="262" font-family="monospace" font-size="12" fill="#10b981">✓ Tests d'impression</text>
+  <rect x="538" y="68" width="226" height="280" rx="12" fill="#0b1428" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <text x="651" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f8fafc">3. Support Utilisateurs</text>
+  <text x="556" y="142" font-family="monospace" font-size="12" fill="#94a3b8">• Identification</text>
+  <text x="556" y="172" font-family="monospace" font-size="12" fill="#94a3b8">• Diagnostic ciblé</text>
+  <text x="556" y="202" font-family="monospace" font-size="12" fill="#94a3b8">• Résolution</text>
+  <text x="556" y="232" font-family="monospace" font-size="12" fill="#94a3b8">• Accompagnement</text>
+  <text x="556" y="262" font-family="monospace" font-size="12" fill="#10b981">✓ Continuité assurée</text>
+  <text x="400" y="400" text-anchor="middle" font-family="monospace" font-size="12" fill="#64748b">Stage 1 — Banque Extérieure d'Algérie (BEA) • Service Télécommunications</text>
+</svg>

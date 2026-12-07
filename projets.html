@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets techniques et TP — CHERIF RAMI | BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body data-page="projets">
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="contenu-principal">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">// Travaux Pratiques &amp; Projets Personnels</span>
+        <h1 class="page-title">Projets <span class="gradient-text">Techniques &amp; TP</span></h1>
+        <p class="page-lead">Mise en place d'un VPN WireGuard sous Debian, sécurisation SSH sous Linux et conception d'une maquette réseau sous Cisco Packet Tracer.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="info-banner">
+          <span>🧪</span>
+          <div>
+            <strong>Distinction importante pour le jury E5 :</strong> Ces projets ont été réalisés dans un <strong>cadre scolaire et personnel</strong> (travaux pratiques sous Debian/Ubuntu, VirtualBox et Cisco Packet Tracer). Ils sont distincts des missions effectuées en entreprise lors des stages à la BEA.
+          </div>
+        </div>
+
+        <div class="toolbar-controls no-print">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="realisations-search" placeholder="Rechercher un projet (WireGuard, SSH, Packet Tracer...)" aria-label="Rechercher dans les projets">
+          </div>
+        </div>
+        <div class="filter-bar no-print" id="realisations-tech-filters"></div>
+
+        <div class="grid-3" id="fiches-grid" style="margin-bottom:44px;"></div>
+
+        <!-- Schéma explicatif WireGuard (Projet 1) -->
+        <article class="glass-card hud-corners reveal" style="margin-bottom:32px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+            <div>
+              <span class="badge badge-emerald">Projet 1 • Architecture VPN</span>
+              <h2 style="margin-top:8px;">Schéma de principe — VPN WireGuard sous Debian</h2>
+            </div>
+            <span class="mono" style="font-size:0.8rem;color:var(--cyan);">Client VPN → Tunnel WireGuard → Serveur Debian → Réseau autorisé</span>
+          </div>
+          <div class="schema-frame">
+            <img src="../assets/images/wireguard-tunnel-schema.svg" alt="Schéma Client VPN vers Tunnel WireGuard vers Serveur Debian vers Réseau autorisé" data-gallery-zoom="../assets/images/wireguard-tunnel-schema.svg" data-gallery-title="Architecture VPN WireGuard sous Debian">
+          </div>
+        </article>
+
+        <!-- Grande galerie d'images (Projet 2 & Projet 3) -->
+        <article class="glass-card reveal">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+            <div>
+              <h3>Grande galerie d'images — Topologie Packet Tracer &amp; Captures Linux (SSH / WireGuard)</h3>
+              <p style="color:var(--text-secondary);font-size:0.88rem;">Cliquez sur n'importe quel visuel pour l'agrandir. Ajoutez vos captures réelles via « Admin Local » ou dans <code>assets/captures/</code>.</p>
+            </div>
+            <span class="badge badge-cyan">Galerie zoomable</span>
+          </div>
+          <div class="capture-gallery">
+            <div class="capture-thumb" data-gallery-zoom="../assets/images/packet-tracer-topology.svg" data-gallery-title="Projet 3 — Schéma topologie Cisco Packet Tracer">
+              <img src="../assets/images/packet-tracer-topology.svg" alt="Schéma topologie Cisco Packet Tracer">
+              <div class="capture-caption">Topologie type Cisco Packet Tracer</div>
+            </div>
+            <div class="capture-thumb" data-gallery-zoom="../assets/captures/capture-placeholder-2.svg" data-gallery-title="Projet 3 — Emplacement capture maquette Packet Tracer">
+              <img src="../assets/captures/capture-placeholder-2.svg" alt="Emplacement capture Packet Tracer">
+              <div class="capture-caption">Capture Packet Tracer (À ajouter)</div>
+            </div>
+            <div class="capture-thumb" data-gallery-zoom="../assets/captures/capture-placeholder-3.svg" data-gallery-title="Projet 3 — Emplacement capture CLI Switch / Routeur">
+              <img src="../assets/captures/capture-placeholder-3.svg" alt="Emplacement capture Cisco IOS">
+              <div class="capture-caption">CLI Switchs &amp; Routeurs (À ajouter)</div>
+            </div>
+            <div class="capture-thumb" data-gallery-zoom="../assets/captures/capture-placeholder-4.svg" data-gallery-title="Projets 1 & 2 — Emplacement captures Debian WireGuard & SSH">
+              <img src="../assets/captures/capture-placeholder-4.svg" alt="Emplacement capture WireGuard et SSH">
+              <div class="capture-caption">Captures Debian WireGuard &amp; SSH (À ajouter)</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/fiches.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

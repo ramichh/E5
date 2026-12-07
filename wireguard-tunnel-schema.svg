@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Schéma explicatif WireGuard : Client VPN vers Tunnel WireGuard vers Serveur Debian vers Réseau autorisé">
+  <rect width="880" height="260" rx="16" fill="#070d1d" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="28" y="32" font-family="monospace" font-size="13" fill="#00e5ff">ARCHITECTURE VPN WIREGUARD SOUS DEBIAN (PROJET TECHNIQUE)</text>
+  <!-- Flèches -->
+  <g stroke="#00e5ff" stroke-width="2.5" fill="none">
+    <line x1="196" y1="130" x2="244" y2="130"/>
+    <polyline points="236,124 244,130 236,136"/>
+    <line x1="424" y1="130" x2="472" y2="130"/>
+    <polyline points="464,124 472,130 464,136"/>
+    <line x1="652" y1="130" x2="700" y2="130"/>
+    <polyline points="692,124 700,130 692,136"/>
+  </g>
+  <!-- Bloc 1 -->
+  <rect x="26" y="82" width="170" height="96" rx="12" fill="#0d172e" stroke="#3b82f6" stroke-width="2"/>
+  <text x="111" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">Client VPN</text>
+  <text x="111" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#93c5fd">Clé privée / publique</text>
+  <text x="111" y="158" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#64748b">AllowedIPs</text>
+  <!-- Bloc 2 -->
+  <rect x="246" y="82" width="178" height="96" rx="12" fill="#13102b" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="335" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e9d5ff">Tunnel WireGuard</text>
+  <text x="335" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#00e5ff">UDP • Chiffré (wg0)</text>
+  <text x="335" y="158" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#94a3b8">ChaCha20-Poly1305</text>
+  <!-- Bloc 3 -->
+  <rect x="474" y="82" width="178" height="96" rx="12" fill="#0d172e" stroke="#00e5ff" stroke-width="2"/>
+  <text x="563" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">Serveur Debian</text>
+  <text x="563" y="138" text-anchor="middle" font-family="monospace" font-size="11" fill="#10b981">ip_forward = 1</text>
+  <text x="563" y="158" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#94a3b8">Filtrage iptables / NAT</text>
+  <!-- Bloc 4 -->
+  <rect x="702" y="82" width="152" height="96" rx="12" fill="#0b1f24" stroke="#10b981" stroke-width="2"/>
+  <text x="778" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ecfdf5">Réseau autorisé</text>
+  <text x="778" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#6ee7b7">Ressources cibles</text>
+  <text x="778" y="158" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#94a3b8">Accès contrôlé</text>
+  <text x="440" y="228" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#64748b">Flux : Client VPN → Tunnel WireGuard → Serveur Debian (IP Forwarding + iptables) → Réseau autorisé</text>
+</svg>

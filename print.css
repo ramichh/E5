@@ -1,0 +1,92 @@
+/* ==========================================================================
+   PRINT.CSS — Version imprimable / Export PDF adaptée au jury BTS SIO E5
+   ========================================================================== */
+
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  #cyber-canvas,
+  .bg-aurora,
+  .cursor-glow,
+  .site-header,
+  .back-to-top,
+  .filter-bar,
+  .toolbar-controls,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding-top: 0 !important;
+    animation: none !important;
+  }
+
+  .page-hero {
+    padding: 12px 0 16px !important;
+    border-bottom: 2px solid #0f172a !important;
+    background: none !important;
+  }
+
+  .glass-card,
+  .table-wrap,
+  .fiche-block,
+  .terminal-window,
+  .ios-block,
+  .schema-frame,
+  .template-notice,
+  .info-banner {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+
+  h1, h2, h3, h4, .gradient-text, .e5-code, .page-kicker, .hero-subtitle, .kpi-number {
+    color: #0f172a !important;
+    background: none !important;
+    -webkit-text-fill-color: #0f172a !important;
+  }
+
+  p, li, td, th, span, strong {
+    color: #1e293b !important;
+  }
+
+  .badge {
+    background: #f1f5f9 !important;
+    border: 1px solid #94a3b8 !important;
+    color: #0f172a !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .modal-backdrop.open {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  .modal-dialog {
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+}

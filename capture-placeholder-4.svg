@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Environnement Debian — VPN WireGuard, iptables et SSH sécurisé">
+  <rect width="800" height="450" rx="16" fill="#070d1d" stroke="#10b981" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="38" rx="16" fill="#0d172e"/>
+  <circle cx="24" cy="19" r="5" fill="#ef4444"/><circle cx="42" cy="19" r="5" fill="#3b82f6"/><circle cx="60" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" font-family="monospace" font-size="13" fill="#10b981">DEBIAN LINUX — WIREGUARD VPN • IPTABLES • OPENSSH</text>
+  <rect x="36" y="64" width="350" height="305" rx="12" fill="#0b1428" stroke="#00e5ff" stroke-opacity="0.35"/>
+  <text x="56" y="96" font-family="monospace" font-size="14" fill="#00e5ff">[TUNNEL WIREGUARD &amp; PARE-FEU]</text>
+  <text x="56" y="134" font-family="monospace" font-size="12.5" fill="#cbd5e1">$ sudo wg-quick up wg0</text>
+  <text x="56" y="164" font-family="monospace" font-size="12.5" fill="#10b981">$ sudo wg show (handshake OK)</text>
+  <text x="56" y="194" font-family="monospace" font-size="12.5" fill="#cbd5e1">$ sysctl net.ipv4.ip_forward = 1</text>
+  <text x="56" y="224" font-family="monospace" font-size="12.5" fill="#cbd5e1">$ iptables -L FORWARD -v -n</text>
+  <text x="56" y="254" font-family="monospace" font-size="12.5" fill="#93c5fd">• NAT MASQUERADE actif</text>
+  <rect x="414" y="64" width="350" height="305" rx="12" fill="#0b1428" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="434" y="96" font-family="monospace" font-size="14" fill="#d8b4fe">[DURCISSEMENT OPENSSH]</text>
+  <text x="434" y="134" font-family="monospace" font-size="12.5" fill="#cbd5e1">Port &lt;personnalisé&gt;</text>
+  <text x="434" y="164" font-family="monospace" font-size="12.5" fill="#10b981">PermitRootLogin no</text>
+  <text x="434" y="194" font-family="monospace" font-size="12.5" fill="#10b981">PubkeyAuthentication yes</text>
+  <text x="434" y="224" font-family="monospace" font-size="12.5" fill="#10b981">PasswordAuthentication no</text>
+  <text x="434" y="254" font-family="monospace" font-size="12.5" fill="#cbd5e1">$ sudo sshd -t &amp;&amp; systemctl status ssh</text>
+  <text x="400" y="410" text-anchor="middle" font-family="monospace" font-size="12" fill="#64748b">Projets techniques Linux &amp; Cybersécurité — Environnement VirtualBox / Debian</text>
+</svg>
